@@ -21,7 +21,7 @@
     "98.css": "^0.1.21",
     "firebase": "^12.6.0",
     "lucide-react": "^1.28.0",
-    "next": "16.3.0",
+    "next": "^16.5.3",
     "react": "19.2.8",
     "react-dom": "19.2.8",
     "tailwindcss": "^4.1.17"
@@ -31,7 +31,7 @@
     "@types/react": "^19.2.0",
     "@types/react-dom": "^19.2.0",
     "eslint": "^9.37.0",
-    "eslint-config-next": "16.3.0",
+    "eslint-config-next": "^16.5.3",
     "jiti": "^2.6.1",
     "prettier": "3.6.2",
     "typescript": "~5.9.0"
